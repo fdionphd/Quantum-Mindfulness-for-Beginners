@@ -3,7 +3,7 @@
 Thesis Research Draft
 
 **Date:** 2024-12-31
-**Author:** F. Dion, Ph.D.
+**Author:** Dion Fryson, Ph.D.
 **ORCID:** https://orcid.org/0009-0008-2558-4897
 **DOI:** 10.5281/zenodo.18398368
 **Subject:** Consciousness Studies
@@ -169,4 +169,4 @@ The integrated practitioner is neither solely a witness nor solely a doer. They 
 ***
 
 **Formal Citation:**
-F. Dion, Ph.D. (2024). [From Stillness to Structure: A Comparative Analysis of Classical and Quantum Mindfulness Paradigms in Consciousness Development](https://doi.org/10.5281/zenodo.18398364). TUOS Press. ORCID: 0009-0008-2558-4897.
+Dion Fryson, Ph.D. (2024). [From Stillness to Structure: A Comparative Analysis of Classical and Quantum Mindfulness Paradigms in Consciousness Development](https://doi.org/10.5281/zenodo.18398364). TUOS Press. ORCID: 0009-0008-2558-4897.
